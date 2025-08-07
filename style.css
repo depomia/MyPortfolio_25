@@ -1,0 +1,215 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+#home{
+    width: 100%;
+    height: 100vh;
+    font-family: "Open Sans", sans-serif;
+    background-image: url("./images/background-image.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logoImg{
+    width: 10%;
+}
+.portHead{
+    margin-top: 8%;
+    position: relative;
+}
+.userName{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Libertinus Serif", serif;
+    font-size: 4rem;
+    margin-bottom: 2.5rem;
+}
+#username{
+    color: rgb(179, 71, 21);
+}
+.underLine{
+    position: absolute;
+    width: 15%;
+    top: -1.3rem;
+    right: 23em;
+}
+.para{
+    font-family: "Roboto Mono", monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+}
+
+#about{
+    background-color: lightgoldenrodyellow;
+}
+
+.aboutHead{
+    font-family: "Permanent Marker", cursive;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 4%;
+    font-size: 2.5rem;
+}
+.aboutSec{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 2% 5% 0 5%;
+    padding: 0 2% 2% 2%;
+}
+.aboutPara{
+    font-family: "Caveat", cursive;
+    font-size: 1.25rem;
+    text-align: justify;
+    letter-spacing: 2px;
+    line-height: 1.7;
+    width: 90%;
+    padding-left: 4rem;
+}
+
+#background{
+    background-color: rgb(255, 255, 227);
+}
+.backHead{
+    font-family: "Permanent Marker", cursive;
+    font-size: 2.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 4%;
+}
+.bgSec{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 5% 5% 0 5%;
+    padding-bottom: 4%;
+}
+.edu{
+    padding: 2% 0;
+}
+.icon{
+    position: relative;
+    width: 60px;
+    height: 60px;
+    border: solid 1px rgb(122, 40, 1);
+    background-color: rgb(179, 71, 21);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 40px 30px 0;
+    left: 120px;
+}
+.brands{
+    color: ghostwhite;
+    font-size: 1.6rem;
+}
+.bgPara{
+    font-size: 1.5rem;
+    line-height: 1.2;
+    text-align: center;
+    margin: 10px 0;
+}
+
+.eduSec{
+    border-bottom: 1px solid rgb(179, 71, 21);
+}
+
+.place{
+    margin: 10px 0;
+    font-size: 20px;
+}
+.dt{
+    display: grid;
+    text-align: center;
+    font-size: 17px;
+}
+
+#contact{
+    background-color: rgb(146, 54, 12);
+    color: white;
+    position: relative;
+}
+.contactHead{
+    width: 55%;
+    padding: 3% 0 4% 2%;
+    margin: 0 5% 2% 2%;
+    position: relative;
+    border-bottom: solid 2px rgb(238, 122, 68);
+}
+.ContPara{
+    font-size: 3.5rem;
+    letter-spacing: 3px;
+}
+.white-circle{
+    position: absolute;
+    width: 39%;
+    left: 16rem;
+    top: 8.6rem;
+    rotate: -5deg;
+}
+.shortPara{
+    font-size: 1.25rem;
+    margin-left: 2%;
+    padding-left: 2%;
+}
+.iconCollection{
+    display: flex;
+    margin-left: 2%;
+    padding-left: 2%;
+}
+.icons{
+    background-color: white;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: saddlebrown;
+    margin: 2%;
+}
+.brand{
+    color: rgb(178, 71, 21);
+    font-size: 1.5rem;
+}
+.lastSec{
+    position: absolute;
+    right: 0;
+    bottom: 20px;
+}
+.contaSec{
+    display: flex;
+}
+.secc{
+    margin: 3%;
+}
+.secc span{
+    line-height: 1.7;
+}
+footer{
+    background-color: rgb(146, 54, 12);
+    text-align: center;
+    padding: 8% 0 2% 0;
+}
+#copyright{
+    color: whitesmoke;
+}
+.upArrow{
+    width: 45px;
+    height: 45px;
+    float: right;
+    margin: -40px 30px 0 0;
+}
